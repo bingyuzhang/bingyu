@@ -51,6 +51,8 @@ layout: default
 
 ## Thesis and notes
 
+- Non-squeezing for the Humilière completion of the Hamiltonian group. [Hexagon](https://hexagonmath.org/2612.00236v1). This answers a question ($\geq 2$ persons including myself) interested in.
+
 - [PhD Thesis](Files/PhD_Thesis.pdf) is my PhD thesis. It basically consists of the last two papers above but is not strictly their sum. [Errata](Files/Thesis_errata.pdf). 
 
 - [Generating functions and Sheaves](Files/GF-Sheaves.pdf) is a note for a short lecture within CIRM Spring School on Symplectic and Contact Topology in 2021. The short lecture, given by Sylvain Courte, introduces the basic notions of generating functions and sheaves.
