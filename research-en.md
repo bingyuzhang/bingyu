@@ -51,7 +51,7 @@ layout: default
 
 ## Thesis and notes
 
-- Non-squeezing for the Humilière completion of the Hamiltonian group. [Hexagon](https://hexagonmath.org/2612.00236v1). This answers a question that $\geq 2$ persons (including me) are interested in.
+- Non-squeezing for the Humilière completion of the Hamiltonian group. [Hexagon](https://hexagonmath.org/2612.00236). This answers a question that $\geq 2$ persons (including me) are interested in.
 
 - [PhD Thesis](Files/PhD_Thesis.pdf) is my PhD thesis. It basically consists of the last two papers above but is not strictly their sum. [Errata](Files/Thesis_errata.pdf). 
 
