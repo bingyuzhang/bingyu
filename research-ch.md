@@ -53,7 +53,7 @@ layout: default
   
 ## 毕业论文及笔记
 
-- Non-squeezing for the Humilière completion of the Hamiltonian group/哈密顿群Humilière完备化的非挤压性. [Hexagon](https://hexagonmath.org/2612.00236v1). 这回答了一个有 $\geq 2$ 人 (包括我在内) 感兴趣的问题.
+- Non-squeezing for the Humilière completion of the Hamiltonian group/哈密顿群Humilière完备化的非挤压性. [Hexagon](https://hexagonmath.org/2612.00236). 这回答了一个有 $\geq 2$ 人 (包括我在内) 感兴趣的问题.
 
 - [PhD Thesis](Files/PhD_Thesis.pdf) 是我的博士论文的. 本文由上述最后两篇论文组成, 但并非简单组合, 互有补充. [勘误](Files/Thesis_errata.pdf). 
 
