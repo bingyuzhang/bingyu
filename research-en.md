@@ -51,6 +51,8 @@ layout: default
 
 ## Thesis and notes
 
+- [Notes on sheaf quantization](Files/sheaf_quantization.pdf). These are expanded notes for the Special Year learning seminar talk at IAS in 2026. (Unfinished) Cleaning up AI-generated content based on some of my handwritten notes, with more expanded technical details.
+
 - Non-squeezing for the Humilière completion of the Hamiltonian group. [Hexagon](https://hexagonmath.org/2612.00236). This answers a question that $\geq 2$ persons (including me) are interested in.
 
 - [PhD Thesis](Files/PhD_Thesis.pdf) is my PhD thesis. It basically consists of the last two papers above but is not strictly their sum. [Errata](Files/Thesis_errata.pdf). 
