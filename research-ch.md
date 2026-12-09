@@ -53,7 +53,7 @@ layout: default
   
 ## 毕业论文及笔记
 
-- [Notes on sheaf quantization](Files/sheaf_quantization.pdf)(层量子化笔记). 这是2026年特殊年学习讨论班报告讲稿的扩充版. 根据我的手写笔记对AI生成的内容进行了整理(未完成), 并补充了更详尽的技术信息.
+- [Notes on sheaf quantization](Files/sheaf_quantization.pdf)(层量子化笔记). 这是2026年高等研究院特殊年学习讨论班报告讲稿的扩充版. 根据我的手写笔记对AI生成的内容进行了整理(未完成), 并补充了更详尽的技术信息.
 
 - Non-squeezing for the Humilière completion of the Hamiltonian group/哈密顿群Humilière完备化的非挤压性. [Hexagon](https://hexagonmath.org/2612.00236). 这回答了一个有 $\geq 2$ 人 (包括我在内) 感兴趣的问题.
 
